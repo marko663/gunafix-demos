@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>Pearl&#x27;s Cherokee Lounge · a GunaFix preview</title>
+<meta name="description" content="A true Arlington dive bar, with live music in the room.">
+<meta name="theme-color" content="#12080A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton:wght@400&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
+<style>
+:root{--canvas:#12080A;--ink:#F6EDE3;--muted:#C9B4A6;--accent:#FF3B6B;--accent2:#F2C14E;--line:#3A1C24;--d:"Anton",Georgia,serif;--b:"IBM Plex Sans",system-ui,sans-serif}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:var(--canvas);color:var(--ink);font:400 17px/1.55 var(--b);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{width:min(var(--wrap,1200px),calc(100% - 32px));margin-inline:auto}
+.demo{position:sticky;top:0;z-index:80;background:var(--ink);color:var(--canvas);font-size:12px;letter-spacing:.04em;padding:8px 16px;text-align:center}
+.demo a{color:var(--accent2, var(--accent));text-decoration:underline}
+h1,h2,h3,.d{font-family:var(--d);font-weight:400;line-height:.95;margin:0}
+.kicker{font:600 11px/1 var(--b);letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:999px;background:var(--accent);color:var(--canvas);text-decoration:none;font:700 13px/1 var(--b);letter-spacing:.08em;text-transform:uppercase;border:0}
+.btn.o{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:16px}
+.nav a.logo{font-family:var(--d);text-decoration:none;font-size:28px}
+.nav ul{display:none;list-style:none;gap:22px;margin:0;padding:0}
+.nav ul a{text-decoration:none;font:600 12px/1 var(--b);letter-spacing:.12em;text-transform:uppercase}
+.burger{width:44px;height:44px;border:0;background:transparent;color:var(--ink);display:flex;flex-direction:column;justify-content:center;gap:6px;cursor:pointer}
+.burger span{display:block;height:2px;background:currentColor;width:22px}
+.mnav{display:none;position:fixed;inset:0;background:var(--canvas);z-index:70;padding:80px 28px;flex-direction:column;gap:22px}
+.mnav.open{display:flex}
+.mnav a{font-family:var(--d);font-size:40px;text-decoration:none}
+.status{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:var(--surface, var(--line));font:700 12px/1 var(--b);letter-spacing:.06em;text-transform:uppercase}
+.status:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent2, var(--accent))}
+.status.closed:before{background:var(--muted)}
+.hero{position:relative;padding:20px 0 60px;overflow:hidden}
+.hero h1{font-size:clamp(56px,16vw,140px)}
+.lede{max-width:38ch;font-size:18px;color:var(--muted)}
+section{padding:72px 0}
+.sec-h{font-size:clamp(40px,8vw,84px);margin:8px 0 28px}
+.gallery{display:grid;gap:10px}
+.gallery figure{margin:0;position:relative;overflow:hidden;border-radius:var(--rad, 18px)}
+.gallery img{width:100%;height:100%;object-fit:cover;transform:scale(1.04);transition:transform .8s ease}
+.gallery figure:hover img{transform:scale(1.08)}
+.gallery figcaption{position:absolute;left:12px;bottom:12px;right:12px;font-size:12px;color:#fff;text-shadow:0 1px 8px #000}
+.menu-list{display:grid;gap:0}
+.menu-item{display:grid;grid-template-columns:1fr auto;gap:8px 20px;padding:16px 0;border-top:1px solid var(--line)}
+.menu-item b{font-size:18px}
+.menu-item .p{font-weight:700}
+.menu-item p{grid-column:1/-1;margin:0;color:var(--muted);font-size:15px}
+.rev-grid{display:grid;gap:16px}
+.rev{background:var(--surface, color-mix(in srgb, var(--ink) 6%, var(--canvas)));border-radius:var(--rad, 18px);padding:22px 22px 18px}
+.rev p{margin:0 0 14px}
+.rev .who{font-size:13px;color:var(--muted)}
+.stars{letter-spacing:2px;color:var(--accent2, var(--accent));font-size:12px;margin-bottom:8px}
+.hrs{display:grid;gap:0}
+.hrs div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px dotted var(--line)}
+.hrs .today{font-weight:800}
+.visit-grid{display:grid;gap:28px}
+iframe.map{width:100%;height:280px;border:0;border-radius:var(--rad, 18px);filter:grayscale(.2)}
+footer{padding:40px 0 120px;font-size:13px;color:var(--muted)}
+footer a{color:var(--ink)}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:60}
+.sticky .btn{width:100%;box-shadow:0 8px 30px rgba(0,0,0,.25)}
+.quote-row{display:grid;gap:16px}
+.quote-row blockquote{margin:0;font-family:var(--d);font-size:clamp(22px,4vw,36px);line-height:1.2}
+@media (min-width:768px){
+  .wrap{width:min(var(--wrap,1200px),calc(100% - 56px))}
+  .nav ul{display:flex}
+  .burger,.sticky{display:none}
+  .hero h1{font-size:clamp(72px,12vw,160px)}
+  section{padding:100px 0}
+  .rev-grid{grid-template-columns:1fr 1fr}
+  .visit-grid{grid-template-columns:1.1fr .9fr;align-items:start}
+  iframe.map{height:360px}
+  .quote-row{grid-template-columns:1fr 1fr}
+}
+@media (min-width:1025px){
+  .wrap{width:min(var(--wrap,1320px),calc(100% - 80px))}
+  .hero h1{font-size:clamp(90px,10vw,180px)}
+  .rev-grid{grid-template-columns:1fr 1fr 1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .gallery img, .btn{transition:none}
+}
+
+:root{--wrap:1280px;--rad:4px;--surface:#1C0C10}
+.hero{min-height:100svh;display:flex;flex-direction:column;padding:0 0 40px}
+.hero-bg{position:absolute;inset:0;z-index:0}
+.hero-bg img{width:100%;height:100%;object-fit:cover;filter:brightness(.45) saturate(1.1)}
+.hero .wrap,.hero .nav{position:relative;z-index:1;color:#F6EDE3}
+.hero .nav a,.hero .burger{color:#F6EDE3}
+.hero h1{font-size:clamp(64px,22vw,200px);text-transform:uppercase;letter-spacing:-.04em;line-height:.8;margin-top:auto;padding-top:18vh;text-shadow:0 8px 40px #000}
+.hero h1 span{display:block}
+.hero .lede{color:#F6EDE3;font-size:18px}
+.marquee{overflow:hidden;border-top:1px solid #3A1C24;border-bottom:1px solid #3A1C24;padding:10px 0;white-space:nowrap;font-family:var(--d);font-size:42px;letter-spacing:.04em;text-transform:uppercase;color:#FF3B6B;opacity:.85}
+.marquee span{display:inline-block;padding-right:2em;animation:mq 22s linear infinite}
+@keyframes mq{to{transform:translateX(-50%)}}
+.gallery{grid-template-columns:1fr 1fr;grid-auto-rows:38vw}
+.gallery figure:nth-child(1){grid-column:1/-1;min-height:52vw}
+@media (min-width:768px){
+  .hero{display:grid;grid-template-columns:1fr 1fr;min-height:92svh;align-items:end}
+  .hero h1{font-size:clamp(80px,11vw,170px);padding-top:0}
+  .gallery{grid-template-columns:repeat(4,1fr);grid-auto-rows:28vw}
+  .gallery figure:nth-child(1){grid-column:1/3;min-height:0}
+  .gallery figure:nth-child(2){grid-column:3/5}
+}
+@media (min-width:1025px){
+  .hero{grid-template-columns:1.1fr .9fr;padding-bottom:0}
+  .hero h1{font-size:9.4vw}
+  .gallery{grid-template-columns:repeat(6,1fr);grid-auto-rows:20vw}
+  .gallery figure:nth-child(1){grid-column:1/4;grid-row:span 2}
+  .gallery figure:nth-child(2){grid-column:4/7}
+}
+
+</style>
+</head>
+<body class="t-dive">
+<div class="demo">This is a free redesign preview by <a href="https://gunafix.com">GunaFix</a> — not the official website of Pearl&#x27;s Cherokee Lounge.</div>
+<section class="hero" id="top">
+          <div class="hero-bg"><img class="" src="images/p01.webp" srcset="images/p01-s.webp 800w, images/p01.webp 1600w" sizes="(max-width:767px) 100vw, 50vw" alt="The Pearl&#x27;s Cherokee Inn sign on West Division Street" loading="lazy"></div>
+          <div class="wrap"><div class="nav"><a class="logo" href="#top">Pearl&#x27;s</a>
+    <ul><li><a href="#story">Story</a></li><li><a href="#photos">Photos</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#visit">Visit</a></li></ul>
+    <button class="burger" aria-label="Menu" data-open><span></span><span></span></button></div>
+    <div class="mnav" data-mnav><a href="#story" data-close>Story</a><a href="#photos" data-close>Photos</a><a href="#reviews" data-close>Reviews</a><a href="#visit" data-close>Visit</a><button class="btn" data-close>Close</button></div>
+            <h1>Pearl&#x27;s<br>Cherokee<br>Lounge</h1>
+            <p class="lede">A true Arlington dive bar, with live music in the room.</p>
+            <p style="margin-top:18px"><span class="status" data-status></span></p>
+            <p style="margin-top:22px"><a class="btn" href="tel:+18172758211">Call Pearl&#x27;s</a></p>
+          </div>
+        </section>
+        <div class="marquee" aria-hidden="true"><span>Live music · Pool · Darts · Arlington, Texas · Pearl's Cherokee Lounge · Live music · Pool · Darts · Arlington, Texas · </span></div>
+<section id="story"><div class="wrap story-grid">
+    <div class="reveal"><p class="kicker">The story</p><h2 class="sec-h">A bit about us</h2></div>
+    <div class="reveal"><p>Pearl&#x27;s Cherokee Lounge is a long-running dive bar on West Division Street in Arlington. Guests come for live music, a cold beer, pool, darts and a room full of regulars. The current website, pearlstx.com, is a single holding page that only says a new site is coming soon.</p><ul><li>Live music on the weekends</li><li>Two pool tables and soft-tip darts</li><li>Italian margaritas the regulars still talk about</li><li>Open late, seven days</li></ul>
+      <p style="color:var(--muted);font-size:14px">Rated 4.4 from 251 Google reviews.</p>
+    </div></div></section>
+<section id="photos"><div class="wrap"><p class="kicker">Photographs</p><h2 class="sec-h">From the room</h2>
+    <p style="color:var(--muted);max-width:50ch">Real photographs of Pearl&#x27;s Cherokee Lounge, taken from the business’s public Google Maps listing. None of these pictures were generated.</p>
+    <div class="gallery"><figure class="reveal"><img class="" src="images/p02.webp" srcset="images/p02-s.webp 800w, images/p02.webp 1600w" sizes="(max-width:767px) 100vw, 50vw" alt="Live music in the room" loading="lazy"><figcaption>Live music in the room</figcaption></figure><figure class="reveal"><img class="" src="images/p03.webp" srcset="images/p03-s.webp 800w, images/p03.webp 1600w" sizes="(max-width:767px) 100vw, 50vw" alt="Neon in the lounge, including the old Marie&#x27;s Cherokee Lounge sign" loading="lazy"><figcaption>Neon in the lounge, including the old Marie&#x27;s Cherokee Lounge sign</figcaption></figure><figure class="reveal"><img class="" src="images/p04.webp" srcset="images/p04-s.webp 800w, images/p04.webp 1600w" sizes="(max-width:767px) 100vw, 50vw" alt="The bar" loading="lazy"><figcaption>The bar</figcaption></figure><figure class="reveal"><img class="" src="images/p05.webp" srcset="images/p05-s.webp 800w, images/p05.webp 1600w" sizes="(max-width:767px) 100vw, 50vw" alt="The room at night" loading="lazy"><figcaption>The room at night</figcaption></figure><figure class="reveal"><img class="" src="images/p06.webp" srcset="images/p06-s.webp 800w, images/p06.webp 1600w" sizes="(max-width:767px) 100vw, 50vw" alt="A pool table, ready for a game" loading="lazy"><figcaption>A pool table, ready for a game</figcaption></figure><figure class="reveal"><img class="" src="images/p07.webp" srcset="images/p07-s.webp 800w, images/p07.webp 1600w" sizes="(max-width:767px) 100vw, 50vw" alt="Musicians on stage" loading="lazy"><figcaption>Musicians on stage</figcaption></figure></div></div></section>
+<section id="menu"><div class="wrap reveal"><p class="kicker">Menu</p><h2 class="sec-h">What’s cooking</h2><p>No drinks or food menu is published on the current website, so this preview does not invent one. Google reviewers mention live music, pool, darts, happy hour and bartenders Lisa and Nicole.</p></div></section>
+<section><div class="wrap"><p class="kicker">In their own words</p><div class="quote-row"><blockquote class="reveal">“Laid back atmosphere, everyone was super friendly... customers and staff!”</blockquote><blockquote class="reveal">“Cozy little dive bar with amazing live music and AWSOME Italian Margaritas.”</blockquote><blockquote class="reveal">“Good prices, Mike the bartender is awesome, and the patrons are very friendly.”</blockquote></div>
+    <p style="color:var(--muted);font-size:13px;margin-top:10px">Short lines taken from Google reviews of Pearl&#x27;s Cherokee Lounge.</p></div></section>
+<section id="reviews"><div class="wrap reveal"><p class="kicker">Google reviews</p><h2 class="sec-h">4.4 from 251 reviews</h2>
+<p style="color:var(--muted)">Quoted verbatim from the public Google Maps listing, 29 Nov 2026. Reviews are not verified by us.</p>
+<div class="rev-grid"><article class="rev reveal"><div class="stars">★★★★★</div><p>“Live music every weekend, listed in Texas Monthly as one of the top 5 Dive bars in Texas, (Jan 2017) this is a true dive bar, jukebox always playing, great Happy Hour, 2 pool tables, 3 soft tip dart boards, inhouse dart league on Thursday.”</p><div class="who">Lisa May · Google review · 6 years ago</div></article><article class="rev reveal"><div class="stars">★★★★★</div><p>“What a fun place! Went with some friends and it was great to have live music in a cozy setting. I think some of the chairs were as old as the place but that was part of the charm of the dive bar. Drinks came fast, there were games to play in back but we sat up front to enjoy the band.”</p><div class="who">Patti Buksa · Google review · 3 years ago</div></article><article class="rev reveal"><div class="stars">★★★★★</div><p>“Love love love Lisa and Nicole!!!! We always get amazing service and the bartenders are top notch!! Ask Lisa for her Italian Margarita, never disapoints. Ask Nicole for her Bloody Mary, best in town. This is our goto chill bar.”</p><div class="who">*Jewels* · Google review · 6 years ago</div></article><article class="rev reveal"><div class="stars">★★★★★</div><p>“Nice little bar... now also serving food. Free live music some nights.”</p><div class="who">RandTx · Google review · 5 years ago</div></article></div>
+</div></section>
+<section id="visit"><div class="wrap visit-grid">
+    <div class="reveal"><p class="kicker">Visit</p><h2 class="sec-h">Come in</h2>
+      <p class="status" data-status>Checking today’s hours</p>
+      <div class="hrs"><div data-day="Monday"><span>Monday</span><span>11 am – 2 am</span></div><div data-day="Tuesday"><span>Tuesday</span><span>11 am – 2 am</span></div><div data-day="Wednesday"><span>Wednesday</span><span>11 am – 2 am</span></div><div data-day="Thursday"><span>Thursday</span><span>11 am – 2 am</span></div><div data-day="Friday"><span>Friday</span><span>11 am – 2 am</span></div><div data-day="Saturday"><span>Saturday</span><span>11 am – 2 am</span></div><div data-day="Sunday"><span>Sunday</span><span>12 pm – 2 am</span></div></div>
+      <p style="margin-top:16px;color:var(--muted);font-size:14px">Hours as listed on public directories, consistent with Google Maps on Sunday 29 Nov 2026 (“Opens 12 pm”).</p>
+      <p><strong>2607 W Division St, Arlington, TX 76012, United States</strong></p>
+      <p><a href="tel:+18172758211">(817) 275-8211</a></p><p><a href="mailto:info@pearlstx.com">info@pearlstx.com</a></p>
+      <p style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
+        <a class="btn" href="tel:+18172758211">Call Pearl&#x27;s</a>
+        <a class="btn o" href="https://maps.google.com/?q=2607+W+Division+St%2C+Arlington%2C+TX+76012%2C+United+States" target="_blank" rel="noopener">Directions</a>
+      </p>
+    </div>
+    <iframe class="map reveal" title="Map" loading="lazy" src="https://maps.google.com/maps?q=2607+W+Division+St%2C+Arlington%2C+TX+76012%2C+United+States&output=embed&hl=en"></iframe>
+    </div></section>
+<footer><div class="wrap">
+    <p>This page is a free redesign preview by <a href="https://gunafix.com">GunaFix</a> (Marko Guna). It is not the official website of Pearl&#x27;s Cherokee Lounge.</p>
+    <p>Photographs are real pictures of the business, taken from its public Google Maps listing. Hours, addresses, telephone numbers, menu items and prices are copied from first-party or clearly sourced public listings and are dated 29 Nov 2026. Google reviews are quoted verbatim. Nothing here was generated as a picture.</p>
+    <p>Current site: <a href="https://www.pearlstx.com/">https://www.pearlstx.com/</a> — One-line holding page: “New Website coming soon!”</p>
+    <p>Preview only · GunaFix · <a href="https://gunafix.com">gunafix.com</a></p>
+    </div></footer>
+    <div class="sticky"><a class="btn" href="tel:+18172758211">Call Pearl&#x27;s</a></div>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+<script>window.GF_TZ="America/Chicago";window.GF_HOURS={"1": ["11:00", "26:00"], "2": ["11:00", "26:00"], "3": ["11:00", "26:00"], "4": ["11:00", "26:00"], "5": ["11:00", "26:00"], "6": ["11:00", "26:00"], "0": ["12:00", "26:00"]};window.GF_HOURS_ON=true;window.GF_OPEN_UNKNOWN_CLOSE={};</script>
+<script src="app.js" defer></script>
+</body></html>

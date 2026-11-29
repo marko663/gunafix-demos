@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>TV Dinner Coffee &amp; Grocery · a GunaFix preview</title>
+<meta name="description" content="Exceptional coffee, cafe food, and a carefully chosen shop — Kitsilano.">
+<meta name="theme-color" content="#1A120E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bungee&family=Space+Grotesk:wght@400;500;600;700&display=swap">
+<style>
+:root{--canvas:#1A120E;--ink:#F6E7C8;--muted:#C9B089;--accent:#F0A000;--accent2:#E24B2A;--line:#3A2A20;--d:"Bungee",Georgia,serif;--b:"Space Grotesk",system-ui,sans-serif}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:var(--canvas);color:var(--ink);font:400 17px/1.55 var(--b);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{width:min(var(--wrap,1200px),calc(100% - 32px));margin-inline:auto}
+.demo{position:sticky;top:0;z-index:80;background:var(--ink);color:var(--canvas);font-size:12px;letter-spacing:.04em;padding:8px 16px;text-align:center}
+.demo a{color:var(--accent2, var(--accent));text-decoration:underline}
+h1,h2,h3,.d{font-family:var(--d);font-weight:400;line-height:.95;margin:0}
+.kicker{font:600 11px/1 var(--b);letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:999px;background:var(--accent);color:var(--canvas);text-decoration:none;font:700 13px/1 var(--b);letter-spacing:.08em;text-transform:uppercase;border:0}
+.btn.o{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:16px}
+.nav a.logo{font-family:var(--d);text-decoration:none;font-size:28px}
+.nav ul{display:none;list-style:none;gap:22px;margin:0;padding:0}
+.nav ul a{text-decoration:none;font:600 12px/1 var(--b);letter-spacing:.12em;text-transform:uppercase}
+.burger{width:44px;height:44px;border:0;background:transparent;color:var(--ink);display:flex;flex-direction:column;justify-content:center;gap:6px;cursor:pointer}
+.burger span{display:block;height:2px;background:currentColor;width:22px}
+.mnav{display:none;position:fixed;inset:0;background:var(--canvas);z-index:70;padding:80px 28px;flex-direction:column;gap:22px}
+.mnav.open{display:flex}
+.mnav a{font-family:var(--d);font-size:40px;text-decoration:none}
+.status{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:var(--surface, var(--line));font:700 12px/1 var(--b);letter-spacing:.06em;text-transform:uppercase}
+.status:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent2, var(--accent))}
+.status.closed:before{background:var(--muted)}
+.hero{position:relative;padding:20px 0 60px;overflow:hidden}
+.hero h1{font-size:clamp(56px,16vw,140px)}
+.lede{max-width:38ch;font-size:18px;color:var(--muted)}
+section{padding:72px 0}
+.sec-h{font-size:clamp(40px,8vw,84px);margin:8px 0 28px}
+.gallery{display:grid;gap:10px}
+.gallery figure{margin:0;position:relative;overflow:hidden;border-radius:var(--rad, 18px)}
+.gallery img{width:100%;height:100%;object-fit:cover;transform:scale(1.04);transition:transform .8s ease}
+.gallery figure:hover img{transform:scale(1.08)}
+.gallery figcaption{position:absolute;left:12px;bottom:12px;right:12px;font-size:12px;color:#fff;text-shadow:0 1px 8px #000}
+.menu-list{display:grid;gap:0}
+.menu-item{display:grid;grid-template-columns:1fr auto;gap:8px 20px;padding:16px 0;border-top:1px solid var(--line)}
+.menu-item b{font-size:18px}
+.menu-item .p{font-weight:700}
+.menu-item p{grid-column:1/-1;margin:0;color:var(--muted);font-size:15px}
+.rev-grid{display:grid;gap:16px}
+.rev{background:var(--surface, color-mix(in srgb, var(--ink) 6%, var(--canvas)));border-radius:var(--rad, 18px);padding:22px 22px 18px}
+.rev p{margin:0 0 14px}
+.rev .who{font-size:13px;color:var(--muted)}
+.stars{letter-spacing:2px;color:var(--accent2, var(--accent));font-size:12px;margin-bottom:8px}
+.hrs{display:grid;gap:0}
+.hrs div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px dotted var(--line)}
+.hrs .today{font-weight:800}
+.visit-grid{display:grid;gap:28px}
+iframe.map{width:100%;height:280px;border:0;border-radius:var(--rad, 18px);filter:grayscale(.2)}
+footer{padding:40px 0 120px;font-size:13px;color:var(--muted)}
+footer a{color:var(--ink)}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:60}
+.sticky .btn{width:100%;box-shadow:0 8px 30px rgba(0,0,0,.25)}
+.quote-row{display:grid;gap:16px}
+.quote-row blockquote{margin:0;font-family:var(--d);font-size:clamp(22px,4vw,36px);line-height:1.2}
+@media (min-width:768px){
+  .wrap{width:min(var(--wrap,1200px),calc(100% - 56px))}
+  .nav ul{display:flex}
+  .burger,.sticky{display:none}
+  .hero h1{font-size:clamp(72px,12vw,160px)}
+  section{padding:100px 0}
+  .rev-grid{grid-template-columns:1fr 1fr}
+  .visit-grid{grid-template-columns:1.1fr .9fr;align-items:start}
+  iframe.map{height:360px}
+  .quote-row{grid-template-columns:1fr 1fr}
+}
+@media (min-width:1025px){
+  .wrap{width:min(var(--wrap,1320px),calc(100% - 80px))}
+  .hero h1{font-size:clamp(90px,10vw,180px)}
+  .rev-grid{grid-template-columns:1fr 1fr 1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .gallery img, .btn{transition:none}
+}
+
+:root{--wrap:1240px;--rad:0;--surface:#2A1C14}
+body{background:#1A120E;color:#F6E7C8}
+.nav a,.lede,.btn.o{color:#F6E7C8}
+.btn.o{box-shadow:inset 0 0 0 2px #F6E7C8}
+.hero h1{font-size:clamp(56px,18vw,150px);text-transform:uppercase;line-height:.85;color:#F0A000;text-shadow:4px 4px 0 #E24B2A}
+.tv{border:10px solid #2A1C14;box-shadow:0 0 0 3px #F0A000, 0 20px 50px #000;background:#000;overflow:hidden;aspect-ratio:4/3}
+.tv img{width:100%;height:100%;object-fit:cover}
+.check{background:repeating-conic-gradient(#F6E7C8 0 25%, #1A120E 0 50%) 0 0/18px 18px;height:14px}
+.gallery{gap:14px}
+.gallery figure{border:6px solid #F0A000;border-radius:0}
+@media (min-width:768px){
+  .hero{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center;min-height:78vh}
+  .hero h1{font-size:9vw}
+  .gallery{grid-template-columns:1fr 1fr 1fr}
+}
+@media (min-width:1025px){
+  .hero h1{font-size:8vw}
+  .gallery{grid-template-columns:repeat(4,1fr);grid-auto-rows:22vw}
+  .gallery figure:nth-child(1){grid-column:span 2;grid-row:span 2}
+}
+
+</style>
+</head>
+<body class="t-retro">
+<div class="demo">This is a free redesign preview by <a href="https://gunafix.com">GunaFix</a> — not the official website of TV Dinner Coffee &amp; Grocery.</div>
+<section class="hero" id="top"><div class="wrap"><div class="nav"><a class="logo" href="#top">TV Dinner</a>
+    <ul><li><a href="#story">Story</a></li><li><a href="#photos">Photos</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#visit">Visit</a></li></ul>
+    <button class="burger" aria-label="Menu" data-open><span></span><span></span></button></div>
+    <div class="mnav" data-mnav><a href="#story" data-close>Story</a><a href="#photos" data-close>Photos</a><a href="#reviews" data-close>Reviews</a><a href="#visit" data-close>Visit</a><button class="btn" data-close>Close</button></div>
+        <div>
+          <p class="kicker">Kitsilano · Vancouver</p>
+          <h1>TV<br>Dinner</h1>
+          <p class="lede">Exceptional coffee, cafe food, and a carefully chosen shop — Kitsilano.</p>
+          <p style="margin-top:14px"><span class="status" data-status></span></p>
+          <p style="margin-top:18px"><a class="btn" href="mailto:info@tvdinnershop.ca">Email TV Dinner</a></p>
+        </div>
+        <div class="tv"><img class="" src="images/p01.webp" srcset="images/p01-s.webp 800w, images/p01.webp 1600w" sizes="(max-width:767px) 100vw, 50vw" alt="The TV Dinner sign in the window" loading="lazy"></div>
+        </div></section><div class="check"></div>
+<section id="story"><div class="wrap story-grid">
+    <div class="reveal"><p class="kicker">The story</p><h2 class="sec-h">A bit about us</h2></div>
+    <div class="reveal"><p>At TV Dinner, in their own words, the mission is “to deliver the ultimate convenience to your kitchen without sacrificing quality” — frozen and refrigerated foods and pantry items, “alongside exceptional coffee and dependable cafe offerings.” The shop sits at 1780 West 3rd Avenue in Kitsilano. Guests talk about a retro room of old televisions, a yellow counter, and sandwiches, coffee and cakes worth crossing town for. The official site is still a coming-soon page.</p><ul><li>1780 West 3rd Avenue, Kitsilano</li><li>Cafe and specialty grocery in one room</li><li>Coffee, breakfast and lunch, plus food to take home</li><li>@tvdinnershop</li></ul>
+      <p style="color:var(--muted);font-size:14px">Rated 4.8 from 237 Google reviews.</p>
+    </div></div></section>
+<section id="photos"><div class="wrap"><p class="kicker">Photographs</p><h2 class="sec-h">From the room</h2>
+    <p style="color:var(--muted);max-width:50ch">Real photographs of TV Dinner Coffee &amp; Grocery, taken from the business’s public Google Maps listing. None of these pictures were generated.</p>
+    <div class="gallery"><figure class="reveal"><img class="" src="images/p02.webp" srcset="images/p02-s.webp 800w, images/p02.webp 1600w" sizes="(max-width:767px) 100vw, 50vw" alt="The shopfront on West 3rd Avenue" loading="lazy"><figcaption>The shopfront on West 3rd Avenue</figcaption></figure><figure class="reveal"><img class="" src="images/p03.webp" srcset="images/p03-s.webp 800w, images/p03.webp 1600w" sizes="(max-width:767px) 100vw, 50vw" alt="The room, with grocery cases and cafe tables" loading="lazy"><figcaption>The room, with grocery cases and cafe tables</figcaption></figure><figure class="reveal"><img class="" src="images/p04.webp" srcset="images/p04-s.webp 800w, images/p04.webp 1600w" sizes="(max-width:767px) 100vw, 50vw" alt="A croissant and a latte" loading="lazy"><figcaption>A croissant and a latte</figcaption></figure><figure class="reveal"><img class="" src="images/p05.webp" srcset="images/p05-s.webp 800w, images/p05.webp 1600w" sizes="(max-width:767px) 100vw, 50vw" alt="Coffee, with a Vancouver coaster" loading="lazy"><figcaption>Coffee, with a Vancouver coaster</figcaption></figure><figure class="reveal"><img class="" src="images/p06.webp" srcset="images/p06-s.webp 800w, images/p06.webp 1600w" sizes="(max-width:767px) 100vw, 50vw" alt="Cake" loading="lazy"><figcaption>Cake</figcaption></figure><figure class="reveal"><img class="" src="images/p07.webp" srcset="images/p07-s.webp 800w, images/p07.webp 1600w" sizes="(max-width:767px) 100vw, 50vw" alt="Grocery cases and a stack of old televisions" loading="lazy"><figcaption>Grocery cases and a stack of old televisions</figcaption></figure><figure class="reveal"><img class="" src="images/p08.webp" srcset="images/p08-s.webp 800w, images/p08.webp 1600w" sizes="(max-width:767px) 100vw, 50vw" alt="A pastry and a coffee" loading="lazy"><figcaption>A pastry and a coffee</figcaption></figure></div></div></section>
+<section id="menu"><div class="wrap reveal"><p class="kicker">Menu</p><h2 class="sec-h">What’s cooking</h2><p>No menu or prices are published on the current website, so this preview does not invent them. Google reviewers mention breakfast sandwiches, a bulgogi sandwich, banana bread, cookies, an iced latte, a croissant and a burger.</p></div></section>
+<section><div class="wrap"><p class="kicker">In their own words</p><div class="quote-row"><blockquote class="reveal">“☕ Ordered an iced latte and a burger, and both were spot-on!”</blockquote><blockquote class="reveal">“Love the service and the ambience of the place!”</blockquote></div>
+    <p style="color:var(--muted);font-size:13px;margin-top:10px">Short lines taken from Google reviews of TV Dinner Coffee &amp; Grocery.</p></div></section>
+<section id="reviews"><div class="wrap reveal"><p class="kicker">Google reviews</p><h2 class="sec-h">4.8 from 237 reviews</h2>
+<p style="color:var(--muted)">Quoted verbatim from the public Google Maps listing, 29 Nov 2026. Reviews are not verified by us.</p>
+<div class="rev-grid"><article class="rev reveal"><div class="stars">★★★★★</div><p>“Stopped by on a quiet Sunday morning with a friend and the place had that perfect low-key weekend buzz going. We split the breakfast sandwich and a slice of banana bread, and honestly the bread alone is worth the trip. Service was quick.”</p><div class="who">Kajal Kajal · Google review · 6 days ago</div></article><article class="rev reveal"><div class="stars">★★★★★</div><p>“I had a bulgogi sandwich, it was pretty tasty! Chips are light and crispy. Spice wise- not spicy but I think there’s hot sauce at the condiment table.”</p><div class="who">S V · Google review · 5 months ago</div></article><article class="rev reveal"><div class="stars">★★★★★</div><p>“I was wondering why this place has 4.9 stars and now I know why. First of all, when you come to the cafe there is a cool vibe/atmosphere.”</p><div class="who">Miriam Flores · Google review · 6 months ago</div></article><article class="rev reveal"><div class="stars">★★★★★</div><p>“Fantastic place et people! We had the chance to have the team of TV Dinner cook our lunches for a TV series production. Our shooting location was near False Creek so it was very convenient to pick up the food. Everyone on set praised for it.”</p><div class="who">Michel Duran · Google review · 6 months ago</div></article></div>
+</div></section>
+<section id="visit"><div class="wrap visit-grid">
+    <div class="reveal"><p class="kicker">Visit</p><h2 class="sec-h">Come in</h2>
+      <p class="status" data-status>Checking today’s hours</p>
+      <p>The current website does not publish hours. Google Maps showed the shop opening at 8 am on Sunday 29 Nov 2026. Full weekly hours were not confirmed from a first-party page, so they are not invented here.</p>
+      <p style="margin-top:16px;color:var(--muted);font-size:14px">The current website does not publish hours. Google Maps showed the shop opening at 8 am on Sunday 29 Nov 2026. Full weekly hours were not confirmed from a first-party page, so they are not invented here.</p>
+      <p><strong>1780 W 3rd Ave, Vancouver, BC V6J 1K4, Canada</strong></p>
+      <p><a href="mailto:info@tvdinnershop.ca">info@tvdinnershop.ca</a></p>
+      <p style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
+        <a class="btn" href="mailto:info@tvdinnershop.ca">Email TV Dinner</a>
+        <a class="btn o" href="https://maps.google.com/?q=1780+W+3rd+Ave%2C+Vancouver%2C+BC+V6J+1K4%2C+Canada" target="_blank" rel="noopener">Directions</a>
+      </p>
+    </div>
+    <iframe class="map reveal" title="Map" loading="lazy" src="https://maps.google.com/maps?q=1780+W+3rd+Ave%2C+Vancouver%2C+BC+V6J+1K4%2C+Canada&output=embed&hl=en"></iframe>
+    </div></section>
+<footer><div class="wrap">
+    <p>This page is a free redesign preview by <a href="https://gunafix.com">GunaFix</a> (Marko Guna). It is not the official website of TV Dinner Coffee &amp; Grocery.</p>
+    <p>Photographs are real pictures of the business, taken from its public Google Maps listing. Hours, addresses, telephone numbers, menu items and prices are copied from first-party or clearly sourced public listings and are dated 29 Nov 2026. Google reviews are quoted verbatim. Nothing here was generated as a picture.</p>
+    <p>Current site: <a href="https://tvdinnershop.ca/">https://tvdinnershop.ca/</a> — One-screen holding page: “New website coming soon!”</p>
+    <p>Preview only · GunaFix · <a href="https://gunafix.com">gunafix.com</a></p>
+    </div></footer>
+    <div class="sticky"><a class="btn" href="mailto:info@tvdinnershop.ca">Email TV Dinner</a></div>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+<script>window.GF_TZ="America/Vancouver";window.GF_HOURS={};window.GF_HOURS_ON=false;window.GF_OPEN_UNKNOWN_CLOSE={};</script>
+<script src="app.js" defer></script>
+</body></html>

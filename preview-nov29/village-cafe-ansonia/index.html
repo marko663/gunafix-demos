@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>The Village Cafe · a GunaFix preview</title>
+<meta name="description" content="Breakfast and lunch, cooked by Chef Angel Alvarez, on Platt Street.">
+<meta name="theme-color" content="#FFFDF7">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bevan:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,600;0,9..40,700;1,9..40,400&display=swap">
+<style>
+:root{--canvas:#FFFDF7;--ink:#1A1714;--muted:#6A6258;--accent:#E2A100;--accent2:#2F6A4A;--line:#E6DFD2;--d:"Bevan",Georgia,serif;--b:"DM Sans",system-ui,sans-serif}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:var(--canvas);color:var(--ink);font:400 17px/1.55 var(--b);-webkit-font-smoothing:antialiased}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.wrap{width:min(var(--wrap,1200px),calc(100% - 32px));margin-inline:auto}
+.demo{position:sticky;top:0;z-index:80;background:var(--ink);color:var(--canvas);font-size:12px;letter-spacing:.04em;padding:8px 16px;text-align:center}
+.demo a{color:var(--accent2, var(--accent));text-decoration:underline}
+h1,h2,h3,.d{font-family:var(--d);font-weight:400;line-height:.95;margin:0}
+.kicker{font:600 11px/1 var(--b);letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 22px;border-radius:999px;background:var(--accent);color:var(--canvas);text-decoration:none;font:700 13px/1 var(--b);letter-spacing:.08em;text-transform:uppercase;border:0}
+.btn.o{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0;gap:16px}
+.nav a.logo{font-family:var(--d);text-decoration:none;font-size:28px}
+.nav ul{display:none;list-style:none;gap:22px;margin:0;padding:0}
+.nav ul a{text-decoration:none;font:600 12px/1 var(--b);letter-spacing:.12em;text-transform:uppercase}
+.burger{width:44px;height:44px;border:0;background:transparent;color:var(--ink);display:flex;flex-direction:column;justify-content:center;gap:6px;cursor:pointer}
+.burger span{display:block;height:2px;background:currentColor;width:22px}
+.mnav{display:none;position:fixed;inset:0;background:var(--canvas);z-index:70;padding:80px 28px;flex-direction:column;gap:22px}
+.mnav.open{display:flex}
+.mnav a{font-family:var(--d);font-size:40px;text-decoration:none}
+.status{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:var(--surface, var(--line));font:700 12px/1 var(--b);letter-spacing:.06em;text-transform:uppercase}
+.status:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent2, var(--accent))}
+.status.closed:before{background:var(--muted)}
+.hero{position:relative;padding:20px 0 60px;overflow:hidden}
+.hero h1{font-size:clamp(56px,16vw,140px)}
+.lede{max-width:38ch;font-size:18px;color:var(--muted)}
+section{padding:72px 0}
+.sec-h{font-size:clamp(40px,8vw,84px);margin:8px 0 28px}
+.gallery{display:grid;gap:10px}
+.gallery figure{margin:0;position:relative;overflow:hidden;border-radius:var(--rad, 18px)}
+.gallery img{width:100%;height:100%;object-fit:cover;transform:scale(1.04);transition:transform .8s ease}
+.gallery figure:hover img{transform:scale(1.08)}
+.gallery figcaption{position:absolute;left:12px;bottom:12px;right:12px;font-size:12px;color:#fff;text-shadow:0 1px 8px #000}
+.menu-list{display:grid;gap:0}
+.menu-item{display:grid;grid-template-columns:1fr auto;gap:8px 20px;padding:16px 0;border-top:1px solid var(--line)}
+.menu-item b{font-size:18px}
+.menu-item .p{font-weight:700}
+.menu-item p{grid-column:1/-1;margin:0;color:var(--muted);font-size:15px}
+.rev-grid{display:grid;gap:16px}
+.rev{background:var(--surface, color-mix(in srgb, var(--ink) 6%, var(--canvas)));border-radius:var(--rad, 18px);padding:22px 22px 18px}
+.rev p{margin:0 0 14px}
+.rev .who{font-size:13px;color:var(--muted)}
+.stars{letter-spacing:2px;color:var(--accent2, var(--accent));font-size:12px;margin-bottom:8px}
+.hrs{display:grid;gap:0}
+.hrs div{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px dotted var(--line)}
+.hrs .today{font-weight:800}
+.visit-grid{display:grid;gap:28px}
+iframe.map{width:100%;height:280px;border:0;border-radius:var(--rad, 18px);filter:grayscale(.2)}
+footer{padding:40px 0 120px;font-size:13px;color:var(--muted)}
+footer a{color:var(--ink)}
+.sticky{position:fixed;left:12px;right:12px;bottom:12px;z-index:60}
+.sticky .btn{width:100%;box-shadow:0 8px 30px rgba(0,0,0,.25)}
+.quote-row{display:grid;gap:16px}
+.quote-row blockquote{margin:0;font-family:var(--d);font-size:clamp(22px,4vw,36px);line-height:1.2}
+@media (min-width:768px){
+  .wrap{width:min(var(--wrap,1200px),calc(100% - 56px))}
+  .nav ul{display:flex}
+  .burger,.sticky{display:none}
+  .hero h1{font-size:clamp(72px,12vw,160px)}
+  section{padding:100px 0}
+  .rev-grid{grid-template-columns:1fr 1fr}
+  .visit-grid{grid-template-columns:1.1fr .9fr;align-items:start}
+  iframe.map{height:360px}
+  .quote-row{grid-template-columns:1fr 1fr}
+}
+@media (min-width:1025px){
+  .wrap{width:min(var(--wrap,1320px),calc(100% - 80px))}
+  .hero h1{font-size:clamp(90px,10vw,180px)}
+  .rev-grid{grid-template-columns:1fr 1fr 1fr 1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .gallery img, .btn{transition:none}
+}
+
+:root{--wrap:1120px;--rad:16px;--surface:#F4EEE0}
+.hero{padding:8px 0 40px}
+.hero h1{font-size:clamp(52px,14vw,120px);letter-spacing:-.02em}
+.hero-band{display:grid;gap:12px;margin-top:20px}
+.hero-band img{width:100%;height:220px;object-fit:cover;border-radius:16px}
+.menu h2{background:var(--accent);color:#1A1714;display:inline-block;padding:6px 14px;border-radius:8px;font-size:28px}
+@media (min-width:768px){
+  .hero-band{grid-template-columns:2fr 1fr 1fr}
+  .hero-band img{height:320px}
+  .hero h1{font-size:9vw}
+  .menu-list{grid-template-columns:1fr 1fr;gap:0 40px}
+  .menu-item{border-top:2px solid var(--ink)}
+}
+@media (min-width:1025px){
+  .hero{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end}
+  .hero-band{grid-column:2;grid-template-columns:1fr 1fr;margin:0}
+  .hero-band img:first-child{grid-column:1/-1;height:380px}
+  .hero h1{font-size:7.2vw;grid-column:1}
+}
+
+</style>
+</head>
+<body class="t-diner">
+<div class="demo">This is a free redesign preview by <a href="https://gunafix.com">GunaFix</a> — not the official website of The Village Cafe.</div>
+<section class="hero" id="top"><div class="wrap"><div class="nav"><a class="logo" href="#top">The Village Cafe</a>
+    <ul><li><a href="#story">Story</a></li><li><a href="#photos">Photos</a></li><li><a href="#menu">Menu</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#visit">Visit</a></li></ul>
+    <button class="burger" aria-label="Menu" data-open><span></span><span></span></button></div>
+    <div class="mnav" data-mnav><a href="#story" data-close>Story</a><a href="#photos" data-close>Photos</a><a href="#menu" data-close>Menu</a><a href="#reviews" data-close>Reviews</a><a href="#visit" data-close>Visit</a><button class="btn" data-close>Close</button></div>
+        <div>
+          <p class="kicker">Ansonia, Connecticut · 4.8 on Google</p>
+          <h1>The Village<br>Cafe</h1>
+          <p class="lede">Breakfast and lunch, cooked by Chef Angel Alvarez, on Platt Street.</p>
+          <p style="margin-top:14px"><span class="status" data-status></span></p>
+          <p style="margin-top:18px"><a class="btn" href="tel:+12037322702">Call the cafe</a></p>
+        </div>
+        <div class="hero-band"><img class="" src="images/p01.webp" srcset="images/p01-s.webp 800w, images/p01.webp 1600w" sizes="(max-width:767px) 100vw, 50vw" alt="The Village Cafe on Platt Street" loading="lazy"><img class="" src="images/p02.webp" srcset="images/p02-s.webp 800w, images/p02.webp 1600w" sizes="(max-width:767px) 100vw, 50vw" alt="The cafe’s sign" loading="lazy"><img class="" src="images/p03.webp" srcset="images/p03-s.webp 800w, images/p03.webp 1600w" sizes="(max-width:767px) 100vw, 50vw" alt="Eggs, toast and home fries" loading="lazy"></div>
+        </div></section>
+<section id="story"><div class="wrap story-grid">
+    <div class="reveal"><p class="kicker">The story</p><h2 class="sec-h">A bit about us</h2></div>
+    <div class="reveal"><p>The Village Cafe is a family breakfast-and-lunch spot at 52 Platt Street in Ansonia. Chef and owner Angel Alvarez, who has 15 years of experience, runs the kitchen. Their own site describes a small restaurant of breakfasts, smoothies, lunches, soups and salads, plus takeout, catering and a private-chef offer. It is a tiny room — guests mention a handful of seats and a window bench — with food that keeps people coming back.</p><ul><li>Family-run, chef-owner Angel Alvarez</li><li>Breakfast and lunch</li><li>Takeout, catering and private chef</li><li>A small dine-in room of about eight seats</li></ul>
+      <p style="color:var(--muted);font-size:14px">Rated 4.8 from 76 Google reviews.</p>
+    </div></div></section>
+<section id="photos"><div class="wrap"><p class="kicker">Photographs</p><h2 class="sec-h">From the room</h2>
+    <p style="color:var(--muted);max-width:50ch">Real photographs of The Village Cafe, taken from the business’s public Google Maps listing. None of these pictures were generated.</p>
+    <div class="gallery"><figure class="reveal"><img class="" src="images/p02.webp" srcset="images/p02-s.webp 800w, images/p02.webp 1600w" sizes="(max-width:767px) 100vw, 50vw" alt="The cafe’s sign" loading="lazy"><figcaption>The cafe’s sign</figcaption></figure><figure class="reveal"><img class="" src="images/p03.webp" srcset="images/p03-s.webp 800w, images/p03.webp 1600w" sizes="(max-width:767px) 100vw, 50vw" alt="Eggs, toast and home fries" loading="lazy"><figcaption>Eggs, toast and home fries</figcaption></figure><figure class="reveal"><img class="" src="images/p04.webp" srcset="images/p04-s.webp 800w, images/p04.webp 1600w" sizes="(max-width:767px) 100vw, 50vw" alt="A breakfast sandwich" loading="lazy"><figcaption>A breakfast sandwich</figcaption></figure><figure class="reveal"><img class="" src="images/p05.webp" srcset="images/p05-s.webp 800w, images/p05.webp 1600w" sizes="(max-width:767px) 100vw, 50vw" alt="The counter" loading="lazy"><figcaption>The counter</figcaption></figure><figure class="reveal"><img class="" src="images/p06.webp" srcset="images/p06-s.webp 800w, images/p06.webp 1600w" sizes="(max-width:767px) 100vw, 50vw" alt="The dining counter" loading="lazy"><figcaption>The dining counter</figcaption></figure><figure class="reveal"><img class="" src="images/p07.webp" srcset="images/p07-s.webp 800w, images/p07.webp 1600w" sizes="(max-width:767px) 100vw, 50vw" alt="The chalkboard" loading="lazy"><figcaption>The chalkboard</figcaption></figure><figure class="reveal"><img class="" src="images/p08.webp" srcset="images/p08-s.webp 800w, images/p08.webp 1600w" sizes="(max-width:767px) 100vw, 50vw" alt="Chicken salad" loading="lazy"><figcaption>Chicken salad</figcaption></figure></div></div></section>
+<section id="menu"><div class="wrap"><p class="kicker">Menu</p><h2 class="sec-h">From the kitchen</h2><p class="reveal">All eggs and omelets are served with home fries and a toasted bagel of your choice.</p><h3 style="margin:28px 0 0;font-size:28px">Breakfast</h3><div class="menu-list"><div class="menu-item reveal"><b>Ham &amp; cheese eggs (2)</b><span class="p">$7.50</span><p>Canadian ham with 2 eggs (any style). American cheese, your bagel or hard roll, with home fries.</p></div><div class="menu-item reveal"><b>Sausage &amp; cheese eggs (2)</b><span class="p">$7.50</span><p>Bagel of your choice or hard roll, 2 eggs (any style), American cheese.</p></div><div class="menu-item reveal"><b>Bacon and cheese eggs (2)</b><span class="p">$7.50</span><p>2 eggs (any style) with bacon and American cheese, served with home fries and a toasted bagel of your choice.</p></div><div class="menu-item reveal"><b>Veggie Omelette</b><span class="p">$9</span><p>3-egg omelette with spinach, cook onions, tomato, Swiss cheese.</p></div><div class="menu-item reveal"><b>Vegetarian Avocado and Bacon Omelette</b><span class="p">$11</span><p>3-egg omelette with crispy bacon, avocado and American cheese.</p></div><div class="menu-item reveal"><b>Cheese eggs (2)</b><span class="p">$6</span></div><div class="menu-item reveal"><b>Breakfast Burger</b><span class="p">$14</span><p>Brioche bread, 10oz angus beef, bacon, American cheese, 2 eggs with chipotle and mayo, served with home fries or regular fries.</p></div><div class="menu-item reveal"><b>The village French Toast</b><span class="p">$9</span><p>Challah bread French toast, served with home fries, fruit and Nutella or syrup.</p></div><div class="menu-item reveal"><b>The Chef Pancake Breakfast</b><span class="p">$9</span><p>The Chef pancake served with home fries, fruit, Nutella or syrup.</p></div></div><p class="reveal" style="margin-top:22px;color:var(--muted);font-size:14px">Breakfast dishes and prices below are copied from the cafe’s own Wix breakfast menu. Lunch and drinks pages exist on the current site but did not load as a separate item list in our check, so they are not invented here. Egg dishes are served with home fries and a toasted bagel of your choice, as the cafe writes.</p></div></section>
+<section><div class="wrap"><p class="kicker">In their own words</p><div class="quote-row"><blockquote class="reveal">“Had a ham, egg, and cheese everything bagel; home fries; and a coffee.”</blockquote><blockquote class="reveal">“The breakfast pizza bacon sausage delicious”</blockquote><blockquote class="reveal">“Sandwiches were very tasty and there was a nice variety in the menu.”</blockquote></div>
+    <p style="color:var(--muted);font-size:13px;margin-top:10px">Short lines taken from Google reviews of The Village Cafe.</p></div></section>
+<section id="reviews"><div class="wrap reveal"><p class="kicker">Google reviews</p><h2 class="sec-h">4.8 from 76 reviews</h2>
+<p style="color:var(--muted)">Quoted verbatim from the public Google Maps listing, 29 Nov 2026. Reviews are not verified by us.</p>
+<div class="rev-grid"><article class="rev reveal"><div class="stars">★★★★★</div><p>“The Village Cafe is one of my favorite places for breakfast and lunch. A true hidden treasure in the heart of Ansonia.”</p><div class="who">Chelsea Stead · Google review · 9 months ago</div></article><article class="rev reveal"><div class="stars">★★★★★</div><p>“The BEST chicken cesar salad ever ! Crotons were seasoned to perfection. Customer service is phenomenal.”</p><div class="who">Basma Bejdadi · Google review · 6 months ago</div></article><article class="rev reveal"><div class="stars">★★★★★</div><p>“Small breakfast and lunch spot with very good breakfast sandwiches and coffee. There are three small tables inside and a window bench with three seats. Service was great, the decor could be improved.”</p><div class="who">Anthony LoFrisco Jr · Google review · 4 months ago</div></article><article class="rev reveal"><div class="stars">★★★★★</div><p>“Very small place, about 8 people can dine in. Mostly take out. Delicious food and friendly service. Accepts credit cards.”</p><div class="who">Samuel Raj · Google review · 4 months ago</div></article></div>
+</div></section>
+<section id="visit"><div class="wrap visit-grid">
+    <div class="reveal"><p class="kicker">Visit</p><h2 class="sec-h">Come in</h2>
+      <p class="status" data-status>Checking today’s hours</p>
+      <div class="hrs"><div data-day="Monday"><span>Monday</span><span>7 am – 3 pm</span></div><div data-day="Tuesday"><span>Tuesday</span><span>7 am – 3 pm</span></div><div data-day="Wednesday"><span>Wednesday</span><span>7 am – 3 pm</span></div><div data-day="Thursday"><span>Thursday</span><span>7 am – 3 pm</span></div><div data-day="Friday"><span>Friday</span><span>7 am – 3 pm</span></div><div data-day="Saturday"><span>Saturday</span><span>7 am – 2 pm</span></div><div data-day="Sunday"><span>Sunday</span><span>Closed</span></div></div>
+      <p style="margin-top:16px;color:var(--muted);font-size:14px">Opening hours taken from Google Maps, 29 Nov 2026.</p>
+      <p><strong>52 Platt St, Ansonia, CT 06401, United States</strong></p>
+      <p><a href="tel:+12037322702">(203) 732-2702</a></p><p><a href="mailto:thevillagerestaurantct@gmail.com">thevillagerestaurantct@gmail.com</a></p>
+      <p style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
+        <a class="btn" href="tel:+12037322702">Call the cafe</a>
+        <a class="btn o" href="https://maps.google.com/?q=52+Platt+St%2C+Ansonia%2C+CT+06401%2C+United+States" target="_blank" rel="noopener">Directions</a>
+      </p>
+    </div>
+    <iframe class="map reveal" title="Map" loading="lazy" src="https://maps.google.com/maps?q=52+Platt+St%2C+Ansonia%2C+CT+06401%2C+United+States&output=embed&hl=en"></iframe>
+    </div></section>
+<footer><div class="wrap">
+    <p>This page is a free redesign preview by <a href="https://gunafix.com">GunaFix</a> (Marko Guna). It is not the official website of The Village Cafe.</p>
+    <p>Photographs are real pictures of the business, taken from its public Google Maps listing. Hours, addresses, telephone numbers, menu items and prices are copied from first-party or clearly sourced public listings and are dated 29 Nov 2026. Google reviews are quoted verbatim. Nothing here was generated as a picture.</p>
+    <p>Current site: <a href="https://thevillagerestaura0.wixsite.com/the-village-cafe">https://thevillagerestaura0.wixsite.com/the-village-cafe</a> — Free Wix subdomain (thevillagerestaura0.wixsite.com) with a Wix ad banner, mixed English/Spanish navigation (“Menús (Nuevo)”), and a 2023 Wix footer. Google Maps has no website listed (“Add website”).</p>
+    <p>Preview only · GunaFix · <a href="https://gunafix.com">gunafix.com</a></p>
+    </div></footer>
+    <div class="sticky"><a class="btn" href="tel:+12037322702">Call the cafe</a></div>
+<script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" defer></script>
+<script>window.GF_TZ="America/New_York";window.GF_HOURS={"1": ["07:00", "15:00"], "2": ["07:00", "15:00"], "3": ["07:00", "15:00"], "4": ["07:00", "15:00"], "5": ["07:00", "15:00"], "6": ["07:00", "14:00"]};window.GF_HOURS_ON=true;window.GF_OPEN_UNKNOWN_CLOSE={};</script>
+<script src="app.js" defer></script>
+</body></html>
