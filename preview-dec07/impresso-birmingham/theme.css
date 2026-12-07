@@ -1,0 +1,29 @@
+/*DESIGN
+## Concept
+"After-hours lounge": midnight navy with brushed-gold hairlines and a high-contrast Bodoni wordmark, echoing the gold Impresso sign over the cake cabinet. Calm, glossy, city-centre.
+
+## Type
+Bodoni Moda (display, italic accents) with Outfit for body.
+
+## Palette
+Midnight #0f1a2e · deep navy #16233c · gold #c9a45c · champagne ink #f3ead9 · muted #a7b0c0.
+
+## Motion
+Split hero with the gold sign photo zooming out; a 3D coverflow "cabinet" of real dishes that turns as you scroll or drag.
+*/
+:root{--bg:#0f1a2e;--ink:#f3ead9;--muted:#a7b0c0;--accent:#c9a45c;--accent-2:#e3c88d;--on-accent:#0f1a2e;--line:rgba(201,164,92,.25);--card:#16233c;--card-2:#1b2a47;--chip-bg:rgba(201,164,92,.12);--display:'Bodoni Moda',serif;--body:'Outfit',system-ui,sans-serif;--display-w:500;--radius:2px;--radius-btn:2px;--pv-bg:#c9a45c;--pv-ink:#0f1a2e;--map-filter:grayscale(.3) contrast(1.05);--star:#c9a45c;--persp:1000px}
+.pv a{color:#0f1a2e;font-weight:700}
+.logo{letter-spacing:.24em;text-transform:uppercase;font-size:20px;color:var(--accent);font-weight:500}
+.hero h1 .ln-w:nth-child(2) .ln{font-style:italic;color:var(--accent)}
+.hero--split .hero-media{border:1px solid var(--accent);padding:12px;background:transparent}
+.hero--split .hero-media>figure{overflow:hidden}
+.story-media .ph{border-radius:2px;outline:1px solid var(--line);outline-offset:8px}
+.three{background:radial-gradient(ellipse at 50% 70%,#1d2d4f,#0b1322 70%)}
+.three .wrap{grid-template-columns:1fr;text-align:center}
+.three .wrap>div:first-child{max-width:640px;margin:0 auto}
+.cf-stage{height:560px}
+.qa{border-radius:2px}
+.qa summary{font-family:var(--display);font-weight:500;font-size:22px}
+.rev{border-radius:2px}
+.btn{letter-spacing:.14em}
+@media (max-width:767px){.cf-stage{height:440px}}

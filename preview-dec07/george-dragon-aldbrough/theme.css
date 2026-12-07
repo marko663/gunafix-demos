@@ -1,0 +1,30 @@
+/*DESIGN
+## Concept
+"Whitewashed village local": chalk-white walls and aubergine trim, like the pub itself on High Street, with gold Cinzel lettering like a painted fascia. Bold and friendly, with a noticeboard for bingo and quiz nights.
+
+## Type
+Cinzel (display caps) with Lato.
+
+## Palette
+Chalk #fbfaf7 · aubergine #4a3f4f · plum-black #241e27 · gold #c79a3b · muted #6e6672.
+
+## Motion
+Split hero of the pub; a six-sided photo cube rolls as you scroll and turns when dragged.
+*/
+:root{--bg:#fbfaf7;--ink:#241e27;--muted:#6e6672;--accent:#4a3f4f;--accent-2:#c79a3b;--on-accent:#fbfaf7;--line:rgba(36,30,39,.13);--card:#fff;--card-2:#f3efe9;--chip-bg:rgba(74,63,79,.08);--display:'Cinzel',serif;--body:'Lato',system-ui,sans-serif;--display-w:700;--display-ls:.02em;--radius:0px;--radius-btn:0px;--pv-bg:#4a3f4f;--pv-ink:#fbfaf7;--star:#c79a3b;--persp:1100px;--cube-edge:#fbfaf7}
+.pv a{color:#e8c77f}
+.logo{font-size:21px;letter-spacing:.06em}.logo em{font-style:normal;color:var(--accent-2)}
+.nav{border-bottom:3px solid var(--accent)}
+.hero h1{font-size:clamp(56px,8vw,128px);line-height:.95}
+.hero h1 .ln-w:nth-child(2) .ln{color:var(--accent-2)}
+.hero--split .hero-media{border:10px solid #fff;box-shadow:0 0 0 1px var(--line),0 40px 80px rgba(36,30,39,.18);transform:rotate(1.5deg)}
+.three{background:#4a3f4f;color:#fbfaf7}
+.three .eyebrow,.three .hint{color:#e8c77f}
+.three p{color:rgba(251,250,247,.82)}
+.whatson{background:#241e27;color:#fbfaf7}
+.whatson .sect-head p{color:#bdb3c0}
+.wo{background:#2f2833;border-color:rgba(232,199,127,.3)}
+.wo b{color:#e8c77f}.wo span{color:#e6e0e8}
+.menu .mi .pr{display:none}
+.rev{border-top:4px solid var(--accent-2)}
+@media (max-width:767px){.hero--split .hero-media{transform:none;border-width:6px}}

@@ -1,0 +1,31 @@
+/*DESIGN
+## Concept
+"Village inn": oak-green panels, cream walls and brass, like the white-painted pub on The Street with its swinging sign. Classic Cormorant headings, chalkboard-style food times, and a 3D inn sign that swings on its bracket.
+
+## Type
+Cormorant Garamond (display) with Karla.
+
+## Palette
+Cream #f4efe4 · oak green #23392b · brass #b8893d · claret #7a2630 · ink #1d241f · muted #6a6c62.
+
+## Motion
+Full-bleed hero of the pub exterior; the inn sign turns from "The Royal Oak" to "Sunday roast" with scroll and swings with scroll speed.
+*/
+:root{--bg:#f4efe4;--ink:#1d241f;--muted:#6a6c62;--accent:#23392b;--accent-2:#d9b56e;--on-accent:#f4efe4;--line:rgba(29,36,31,.15);--card:#fbf7ee;--card-2:#ebe3d1;--chip-bg:rgba(35,57,43,.09);--display:'Cormorant Garamond',serif;--body:'Karla',system-ui,sans-serif;--display-w:600;--radius:6px;--pv-bg:#23392b;--pv-ink:#f4efe4;--hero-wash:linear-gradient(180deg,rgba(20,30,22,.1),rgba(20,30,22,.82));--star:#b8893d;--persp:1200px;--frame:#23392b;--gilt:#d9b56e;--iron:#1b1b19}
+.logo{font-size:28px;font-weight:700;letter-spacing:.02em}
+.hero h1{font-size:clamp(60px,8.6vw,140px);line-height:.92;font-weight:600}
+.hero h1 .ln-w:nth-child(2) .ln{font-style:italic;color:#d9b56e}
+.hero--full .chip{background:rgba(35,57,43,.6)}
+.story .facts li{background:var(--card)}
+.three{background:#23392b;color:#f4efe4}
+.three .eyebrow,.three .hint{color:#d9b56e}
+.three p{color:rgba(244,239,228,.85)}
+.menu{background:#1d241f;color:#efe9dc}
+.menu .sect-head p,.menu .mi p{color:#b9b6a8}
+.menu .mi{border-bottom-color:rgba(239,233,220,.18)}
+.menu .mi .pr{color:#d9b56e}
+.menu .tab{color:#efe9dc;border-color:rgba(239,233,220,.3)}
+.menu .tab[aria-selected=true]{background:#d9b56e;color:#1d241f;border-color:#d9b56e}
+.menu .note{background:rgba(239,233,220,.07);color:#efe9dc;border-color:#d9b56e}
+.menu h2{font-style:italic}
+.rev{background:var(--card)}

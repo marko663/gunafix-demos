@@ -1,0 +1,34 @@
+/*DESIGN
+## Concept
+"Trattoria on the Hill": cream linen, brick red and espresso ink, like the red-brick building and white awning on 4 Avenue SE. Italic Playfair headlines, a menu set like a printed card, and a check-cloth pattern behind the build-your-pasta cards.
+
+## Type
+Playfair Display (italic for emphasis) with Work Sans for body.
+
+## Palette
+Cream #f6efe3 · brick #9e2b25 · basil #3f6b3a · espresso ink #2a1b14 · muted #7a6553.
+
+## Motion
+Split hero with photo zoom-out on scroll; 3D flip cards turn one by one as you scroll; pointer tilt on laptop.
+*/
+:root{--bg:#f6efe3;--ink:#2a1b14;--muted:#7a6553;--accent:#9e2b25;--accent-2:#f3c9a5;--on-accent:#fff8ef;--line:rgba(42,27,20,.14);--card:#fffaf2;--card-2:#f1e5d3;--chip-bg:rgba(158,43,37,.08);--display:'Playfair Display',serif;--body:'Work Sans',system-ui,sans-serif;--display-w:700;--radius:4px;--pv-bg:#2a1b14;--pv-ink:#f6efe3;--star:#c0892b;--persp:1200px}
+.logo{font-style:italic;color:var(--accent);font-size:28px}
+.hero h1{font-weight:700}
+.hero h1 .ln-w:nth-child(2) .ln{font-style:italic;color:var(--accent)}
+.hero--split .hero-media{border-radius:200px 200px 4px 4px;box-shadow:24px 24px 0 var(--accent)}
+.story-media .ph{border-radius:4px}
+.three{background-color:#9e2b25;color:#fff8ef;background-image:linear-gradient(45deg,rgba(255,255,255,.07) 25%,transparent 25%,transparent 75%,rgba(255,255,255,.07) 75%),linear-gradient(45deg,rgba(255,255,255,.07) 25%,transparent 25%,transparent 75%,rgba(255,255,255,.07) 75%);background-size:56px 56px;background-position:0 0,28px 28px}
+.three .eyebrow,.three .hint{color:#f3c9a5}
+.three .wrap{grid-template-columns:1fr;gap:44px}
+.three .wrap>div:first-child{display:grid;grid-template-columns:1fr 1fr;gap:0 64px;align-items:end}
+.three .wrap>div:first-child .eyebrow{grid-column:1/-1}
+.three .wrap>div:first-child h2{margin:0}
+.flip{aspect-ratio:auto;height:440px}.flips{gap:20px}.flip-b{padding:26px 24px}.flip-b ul{font-size:15px}
+.flip-b{background:#fffaf2;color:#2a1b14}.flip-b li{border-color:rgba(42,27,20,.12)}.flip-b .fnum{color:#9e2b25;opacity:1}
+.menu .wrap{background:var(--card);padding:clamp(28px,5vw,72px);border:1px solid var(--line);box-shadow:0 30px 80px rgba(42,27,20,.08);width:min(1240px,100% - 64px)}
+.menu .mi .pr{color:var(--accent)}
+.tab{border-radius:2px}
+.rev{border-radius:2px;background:#fffaf2}
+.reviews{background:#efe4d2}
+@media (max-width:1024px) and (min-width:768px){.flip{height:400px}.flips{grid-template-columns:1fr 1fr}.flip-b ul{font-size:14px}.hero--split .hero-media{box-shadow:14px 14px 0 var(--accent)}}
+@media (max-width:767px){.three .wrap>div:first-child{grid-template-columns:1fr}.three .wrap>div:first-child h2{margin-bottom:18px}.flips{grid-template-columns:1fr}.flip{height:270px}.flip-b ul{font-size:14px;columns:2;column-gap:18px}.menu .wrap{width:calc(100% - 20px);padding:28px 18px}.hero--split .hero-media{border-radius:140px 140px 4px 4px;box-shadow:10px 10px 0 var(--accent)}}

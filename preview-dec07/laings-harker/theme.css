@@ -1,0 +1,30 @@
+/*DESIGN
+## Concept
+"Farm-shop journal": oat paper, forest green and a log-fire glow. A big editorial headline over a three-photo strip (dining room, the festive entrance, the roadside sign), postcard-style captions, and a festive ribbon for the Christmas season.
+
+## Type
+DM Serif Display (with italics) and Manrope.
+
+## Palette
+Oat #f3eee2 · forest #2f4a37 · moss #6f8a5b · ember #c4622d · ink #1f2a22 · muted #6b6f60.
+
+## Motion
+Hero strip images drift on scroll; the postcard deck fans out into 3D space as you scroll and tilts with the pointer.
+*/
+:root{--bg:#f3eee2;--ink:#1f2a22;--muted:#6b6f60;--accent:#2f4a37;--accent-2:#c4622d;--on-accent:#f3eee2;--line:rgba(31,42,34,.15);--card:#fbf8f0;--card-2:#e9e3d2;--chip-bg:rgba(47,74,55,.09);--display:'DM Serif Display',serif;--body:'Manrope',system-ui,sans-serif;--display-w:400;--radius:10px;--pv-bg:#2f4a37;--pv-ink:#f3eee2;--star:#c4622d;--persp:1300px}
+.pv a{color:#f0c9a8}
+.logo{font-size:30px}
+.hero--stack .hero-copy{display:grid;grid-template-columns:1.25fr .75fr;gap:0 64px;align-items:end}
+.hero--stack .hero-copy .eyebrow{grid-column:1/-1;margin-bottom:18px}
+.hero--stack .hero-copy .side{padding-bottom:12px}
+.hero--stack .lede{margin:0 0 20px}
+.hero h1{font-size:clamp(60px,8vw,128px);line-height:.95}
+.hero h1 .ln-w:nth-child(2) .ln{font-style:italic;color:var(--accent-2)}
+.three{background:#2f4a37;color:#f3eee2}
+.three .eyebrow{color:#e7b48f}
+.three p{color:rgba(243,238,226,.85)}
+.menu .tab[aria-selected=true]{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}
+.panel#p-2 .mi .pr,.panel#p-3 .mi .pr{color:var(--accent-2)}
+.rev{background:var(--card)}
+.visit{background:#e9e3d2}
+@media (max-width:1024px){.hero--stack .hero-copy{grid-template-columns:1fr}.hero--stack .lede{margin:22px 0 20px}}

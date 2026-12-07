@@ -1,0 +1,30 @@
+/*DESIGN
+## Concept
+"Sage-walled front room": the soft green walls, chalkboards and patterned tablecloths from Nurtch's own room. Calm sage ground, terracotta accent, a friendly lower-case wordmark and rounded cards; warm and inclusive rather than slick.
+
+## Type
+Fraunces (soft serif, italic accents) with Nunito Sans.
+
+## Palette
+Sage #e6ebe1 · deep sage #3f5a47 · terracotta #c46a43 · cream card #fbfaf5 · ink #22302a · muted #5f6d64.
+
+## Motion
+Split hero with a rounded photo window; a zig-zag folded photo board opens flat as you scroll.
+*/
+:root{--bg:#e6ebe1;--ink:#22302a;--muted:#5f6d64;--accent:#3f5a47;--accent-2:#c46a43;--on-accent:#fbfaf5;--line:rgba(34,48,42,.14);--card:#fbfaf5;--card-2:#f1efe6;--chip-bg:rgba(63,90,71,.1);--display:'Fraunces',serif;--body:'Nunito Sans',system-ui,sans-serif;--display-w:600;--radius:24px;--pv-bg:#3f5a47;--pv-ink:#fbfaf5;--star:#c46a43;--persp:1300px}
+.pv a{color:#f2c3a8}
+.logo{font-size:30px;font-weight:600;letter-spacing:-.02em}.logo em{font-style:normal;color:var(--accent-2)}
+.hero h1{font-weight:600;letter-spacing:-.025em}
+.hero h1 .ln-w:nth-child(2) .ln{font-style:italic;color:var(--accent-2);font-weight:400}
+.hero--split .hero-media{border-radius:240px 240px 24px 24px}
+.story{background:var(--card)}
+.three{background:#3f5a47;color:#fbfaf5}.three .eyebrow{color:#f2c3a8}.three p{color:rgba(251,250,245,.85)}
+.whatson{background:#f1efe6}
+.wo{background:var(--card)}.wo b{color:var(--accent-2)}
+.menu .mi .pr{display:none}
+.tab[aria-selected=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.three .wrap{grid-template-columns:1fr;text-align:center;gap:24px}
+.three .wrap>div:first-child{max-width:620px;margin:0 auto}
+.fold-stage{--pw:168px;height:420px}
+@media (max-width:1024px) and (min-width:768px){.fold-stage{--pw:124px;height:360px}}
+@media (max-width:767px){.fold-stage{--pw:106px;height:400px}}

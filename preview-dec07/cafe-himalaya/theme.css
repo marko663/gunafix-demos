@@ -1,0 +1,30 @@
+/*DESIGN
+## Concept
+"Prayer-flag dusk": a warm, dark East Village dining room at night. Deep maroon ground, saffron accent, and a five-colour prayer-flag stripe (blue, white, red, green, yellow) as the signature line.
+
+## Type
+Gloock (display serif, large and tight) with Inter Tight for body and labels.
+
+## Palette
+Maroon #2a0f12 · ember #3a1519 · saffron #f2a33a · cream ink #f6ead8 · muted #c9b29a.
+
+## Motion
+Full-bleed storefront hero with slow parallax zoom; line-by-line headline rise; reveals on scroll.
+*/
+:root{--bg:#2a0f12;--ink:#f6ead8;--muted:#c9b29a;--accent:#f2a33a;--accent-2:#f2a33a;--on-accent:#2a0f12;--line:rgba(246,234,216,.16);--card:#3a1519;--card-2:#45191e;--chip-bg:rgba(246,234,216,.09);--display:'Gloock',serif;--body:'Inter Tight',system-ui,sans-serif;--display-w:400;--radius:16px;--pv-bg:#f2a33a;--pv-ink:#2a0f12;--hero-wash:linear-gradient(180deg,rgba(42,15,18,.2) 0%,rgba(42,15,18,.35) 45%,rgba(42,15,18,.95) 100%);--map-filter:sepia(.35) saturate(1.1);--star:#f2a33a;--persp:1100px}
+.pv a{color:#2a0f12;font-weight:700}
+.nav{border-bottom:0}
+.nav::after{content:"";position:absolute;left:0;right:0;bottom:-4px;height:4px;background:linear-gradient(90deg,#2b5fb4 0 20%,#f6ead8 20% 40%,#c8312b 40% 60%,#2f8a4b 60% 80%,#f2c230 80%)}
+.logo b{color:var(--accent);font-weight:400;margin-left:4px}
+.hero--full .hero-bg img{object-position:50% 60%}
+.hero h1{font-size:clamp(60px,8vw,128px);line-height:.92}
+.hero--full .wrap{padding-top:120px}
+.hero h1 .ln-w:nth-child(2) .ln{color:var(--accent);font-style:italic}
+.story{background:linear-gradient(180deg,var(--bg),#33121a)}
+.three{background:radial-gradient(ellipse at 70% 50%,#4a1a1f,var(--bg) 70%)}
+.ring .face .ph{border:3px solid #f2a33a}
+.menu .mi .pr{color:var(--accent)}
+.tab[aria-selected=true]{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.rev{background:var(--card)}
+.visit{background:#220b0e}
+@media (max-width:767px){.hero h1{font-size:clamp(56px,17vw,84px)}}
