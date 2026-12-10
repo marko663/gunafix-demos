@@ -1,0 +1,313 @@
+{
+ "_nota": "Carta copiada de la web anterior (SITE123). Solo limpieza tipográfica (coma decimal, espacios, apóstrofo). Correcciones propuestas NO aplicadas: 'Swarma Rollo' -> 'Shawarma Rollo'; 'Te Egipcio/ Tes' -> 'Té egipcio / Tés'. Baklava's sin precio en la web (S/M) -> 'Consultar'. La antigua pestaña POSTRES se divide en CAFÉS, TÉS E INFUSIONES y POSTRES.",
+ "categorias": [
+  {
+   "id": "aperitivos",
+   "nombre": "Aperitivos",
+   "items": [
+    {
+     "n": "Hummus",
+     "d": "Puré de garbanzos con crema de sésamo",
+     "p": "4,00 €",
+     "img": "hummus"
+    },
+    {
+     "n": "Baba ganoush / Mutabal",
+     "d": "Puré de berenjena con crema de sésamo",
+     "p": "4,00 €",
+     "img": "baba-ganoush"
+    },
+    {
+     "n": "Lebna",
+     "d": "Queso fresco con yogurt y hierbabuena",
+     "p": "4,00 €",
+     "img": "lebna"
+    },
+    {
+     "n": "Variados",
+     "d": "Salchichas, hummus y lebna",
+     "p": "5,00 €"
+    }
+   ]
+  },
+  {
+   "id": "ensaladas",
+   "nombre": "Ensaladas",
+   "items": [
+    {
+     "n": "Ave",
+     "d": "Lechuga, pollo y tomate con tahina",
+     "p": "5,50 €"
+    },
+    {
+     "n": "JiarBi Labán",
+     "d": "lechuga, tomate, crema de yogurt con pepino, hierbabuena y ajo",
+     "p": "5,50 €"
+    },
+    {
+     "n": "Griega",
+     "d": "Lechuga, tomate y queso feta con tahina",
+     "p": "5,50 €",
+     "img": "griega"
+    },
+    {
+     "n": "Egipcia",
+     "d": "Lechuga, tomate, guindillas no picantes y tahina",
+     "p": "5,50 €"
+    }
+   ]
+  },
+  {
+   "id": "pan-pita",
+   "nombre": "Pan pita",
+   "items": [
+    {
+     "n": "Jamón y Queso",
+     "d": "",
+     "p": "5,50 €"
+    },
+    {
+     "n": "Berenjena",
+     "d": "",
+     "p": "5,50 €"
+    },
+    {
+     "n": "Campestre",
+     "d": "Jamón de York con lechuga y tomate",
+     "p": "5,50 €"
+    },
+    {
+     "n": "Vegetal",
+     "d": "Verduras varias salteadas",
+     "p": "6,00 €"
+    },
+    {
+     "n": "Shawarma Cebolla",
+     "d": "Ternera especiada y cebolla dulce pochada",
+     "p": "6,50 €"
+    },
+    {
+     "n": "Pollo",
+     "d": "",
+     "p": "6,50 €"
+    },
+    {
+     "n": "Shawarma",
+     "d": "Ternera con especias shawarma",
+     "p": "6,50 €"
+    },
+    {
+     "n": "Ternera",
+     "d": "",
+     "p": "6,50 €"
+    },
+    {
+     "n": "Ramsés",
+     "d": "Ternera con tomate y lechuga",
+     "p": "7,50 €",
+     "img": "ramses"
+    },
+    {
+     "n": "Especial Pollo",
+     "d": "Pollo con verduras salteadas",
+     "p": "7,50 €"
+    },
+    {
+     "n": "Capuccino",
+     "d": "Ternera con verduras salteadas",
+     "p": "7,50 €"
+    },
+    {
+     "n": "Chef",
+     "d": "Ternera especiada con tomate y berenjena",
+     "p": "7,50 €"
+    }
+   ]
+  },
+  {
+   "id": "especialidades",
+   "nombre": "Especialidades",
+   "items": [
+    {
+     "n": "Swarma Rollo",
+     "d": "Falafel, ternera o pollo con lechuga, tomate y cebolla",
+     "p": "6,00 €"
+    },
+    {
+     "n": "Falafel (3 unidades)",
+     "d": "Croquetas de garbanzos, lechuga, tomate y cebolla en pan de pita",
+     "p": "6,00 €",
+     "img": "falafel"
+    },
+    {
+     "n": "Nakanek",
+     "d": "Salchichas al estilo egipcio",
+     "p": "6,50 €",
+     "img": "nakanek"
+    },
+    {
+     "n": "Dolma al plato",
+     "d": "4 unidades de hojas de parra rellenas de arroz",
+     "p": "6,50 €"
+    },
+    {
+     "n": "Kafta (3 unidades)",
+     "d": "Mini hamburguesas de ternera al grill con lechuga, tomate y cebolla en pan de pita",
+     "p": "7,50 €",
+     "img": "kafta"
+    },
+    {
+     "n": "Mousaka griega",
+     "d": "Berenjenas al horno rellenas de ternera",
+     "p": "8,00 €"
+    }
+   ]
+  },
+  {
+   "id": "cafes",
+   "nombre": "Cafés, tés e infusiones",
+   "items": [
+    {
+     "n": "Infusiones",
+     "d": "",
+     "p": "1,50 €"
+    },
+    {
+     "n": "Te Egipcio / Tes",
+     "d": "",
+     "p": "2,00 €"
+    },
+    {
+     "n": "Café Bombón",
+     "d": "",
+     "p": "2,50 €"
+    },
+    {
+     "n": "Capuccino",
+     "d": "",
+     "p": "2,50 €"
+    },
+    {
+     "n": "Caramel Latte",
+     "d": "",
+     "p": "2,50 €"
+    },
+    {
+     "n": "Chocolate Clásico",
+     "d": "",
+     "p": "2,50 €"
+    }
+   ]
+  },
+  {
+   "id": "postres",
+   "nombre": "Postres",
+   "items": [
+    {
+     "n": "Ración de tarta",
+     "d": "Queso y pistachos o Stracciatella",
+     "p": "2,50 €",
+     "img": "tarta"
+    },
+    {
+     "n": "Baklava’s",
+     "d": "",
+     "p": "Consultar"
+    }
+   ]
+  },
+  {
+   "id": "bebidas",
+   "nombre": "Bebidas",
+   "items": [
+    {
+     "n": "Agua",
+     "d": "",
+     "p": "1,20 €"
+    },
+    {
+     "n": "Coca Cola 33CL",
+     "d": "",
+     "p": "2,00 €"
+    },
+    {
+     "n": "Kas Naranja 33CL",
+     "d": "",
+     "p": "2,00 €"
+    },
+    {
+     "n": "Nestea 33CL",
+     "d": "",
+     "p": "2,00 €"
+    },
+    {
+     "n": "Cerveza Alhambra Reserva",
+     "d": "",
+     "p": "2,70 €"
+    },
+    {
+     "n": "Desperados",
+     "d": "",
+     "p": "2,70 €"
+    },
+    {
+     "n": "Cerveza Libanesa",
+     "d": "",
+     "p": "2,70 €"
+    }
+   ]
+  },
+  {
+   "id": "vinos",
+   "nombre": "Vinos",
+   "items": [
+    {
+     "n": "Navarro",
+     "d": "",
+     "p": "10 €"
+    },
+    {
+     "n": "Cordovín",
+     "d": "",
+     "p": "10 €"
+    },
+    {
+     "n": "Rueda",
+     "d": "",
+     "p": "10 €"
+    },
+    {
+     "n": "Vino Faustino Crianza",
+     "d": "",
+     "p": "12 €"
+    }
+   ]
+  }
+ ],
+ "mesa": [
+  {
+   "cat": "Aperitivos",
+   "item": "Hummus"
+  },
+  {
+   "cat": "Aperitivos",
+   "item": "Baba ganoush / Mutabal"
+  },
+  {
+   "cat": "Aperitivos",
+   "item": "Lebna"
+  },
+  {
+   "cat": "Ensaladas",
+   "item": "Griega"
+  },
+  {
+   "cat": "Especialidades",
+   "item": "Nakanek"
+  },
+  {
+   "cat": "Postres",
+   "item": "Ración de tarta"
+  }
+ ]
+}

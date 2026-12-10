@@ -1,0 +1,392 @@
+[
+ {
+  "cat": "Couscous",
+  "name": "Méchoui",
+  "desc": "1,2 kg (épaule d’agneau entière, 30 minutes d’attente pour la préparation)",
+  "price": "40.90"
+ },
+ {
+  "cat": "Couscous",
+  "name": "Méchoui 2 couverts",
+  "desc": "",
+  "price": "54.90"
+ },
+ {
+  "cat": "Couscous",
+  "name": "½ Méchoui",
+  "desc": "",
+  "price": "29.90"
+ },
+ {
+  "cat": "Couscous",
+  "name": "Royal",
+  "desc": "1brochette d’agneau,1 côte d’agneau, 1 cuisse de poulet, 1 merguez, 1 tranche de jarret d’agneau",
+  "price": "31.90"
+ },
+ {
+  "cat": "Couscous",
+  "name": "Plateau Pacha 2 couverts ( Ex Royal 2 couverts)",
+  "desc": "Royal+1merguez+1cote d’agneau+1 morceau de viande mijotée)",
+  "price": "49.90"
+ },
+ {
+  "cat": "Couscous",
+  "name": "Grillades",
+  "desc": "1brochette de bœuf, 2 côtes d’agneau, 1 brochette de poulet, 1 merguez, 1 kefta",
+  "price": "31.90"
+ },
+ {
+  "cat": "Couscous",
+  "name": "Plateau Impérial pour 2 couverts  (Ex Grillades 2 couverts)",
+  "desc": "grillade+ 1 brochette de kefta+ 1 brochette de poulet+ 1merguez",
+  "price": "49.90"
+ },
+ {
+  "cat": "Couscous",
+  "name": "Gigot",
+  "desc": "tranche de gigot d'agneau grillée",
+  "price": "23.90"
+ },
+ {
+  "cat": "Couscous",
+  "name": "Ragout",
+  "desc": "souris d’agneau mijotée",
+  "price": "23.90"
+ },
+ {
+  "cat": "Couscous",
+  "name": "Tranche d’agneau de lait à la marocaine",
+  "desc": "Accompagné d’une sauce aux oignons confits et raisins",
+  "price": "26.90"
+ },
+ {
+  "cat": "Couscous",
+  "name": "Côtes d’agneau",
+  "desc": "",
+  "price": "26.00"
+ },
+ {
+  "cat": "Couscous",
+  "name": "Kefta",
+  "desc": "viande hachée grillée pur bœuf à la coriandre et au cumin",
+  "price": "20.90"
+ },
+ {
+  "cat": "Couscous",
+  "name": "Poulet 1/2 poulet",
+  "desc": "",
+  "price": "19.90"
+ },
+ {
+  "cat": "Couscous",
+  "name": "Merguez maison",
+  "desc": "",
+  "price": "19.90"
+ },
+ {
+  "cat": "Couscous",
+  "name": "Brochettes agneau ( grandes brochettes 2 pièces)",
+  "desc": "Brochette d'agneau supplémentaire 4.90€",
+  "price": "25.90"
+ },
+ {
+  "cat": "Couscous",
+  "name": "Brochettes d’agneau (5 petites brochettes)",
+  "desc": "Petite brochette d'agneau supplémentaire:  1.90€",
+  "price": "19.90"
+ },
+ {
+  "cat": "Couscous",
+  "name": "Brochettes de bœuf",
+  "desc": "brochette de boeuf supplémentaiRE 4.90€",
+  "price": "25.90"
+ },
+ {
+  "cat": "Couscous",
+  "name": "Trio de brochettes (agneau, boeuf et poulet)",
+  "desc": "",
+  "price": "27.90"
+ },
+ {
+  "cat": "Couscous",
+  "name": "Brochettes de volaille (filet de poulet grillé)",
+  "desc": "",
+  "price": "19.90"
+ },
+ {
+  "cat": "Couscous",
+  "name": "Brochettes de volaille (mini pilons grillés)",
+  "desc": "",
+  "price": "18.00"
+ },
+ {
+  "cat": "Couscous",
+  "name": "Côte à l’os (+ ou - 600 gr)",
+  "desc": "",
+  "price": "36.00"
+ },
+ {
+  "cat": "Couscous",
+  "name": "Couscous adulte sans viande",
+  "desc": "Couscous semoule et légumes",
+  "price": "15.00"
+ },
+ {
+  "cat": "Couscous",
+  "name": "Couscous Enfants – de 12 ans Viande au choix en portion enfant",
+  "desc": "",
+  "price": "14.00"
+ },
+ {
+  "cat": "Entrées Froides",
+  "name": "Salade Maison",
+  "desc": "",
+  "price": "11.90"
+ },
+ {
+  "cat": "Entrées Froides",
+  "name": "Salade Merguez",
+  "desc": "",
+  "price": "10.90"
+ },
+ {
+  "cat": "Entrées Froides",
+  "name": "Salade tunisienne",
+  "desc": "",
+  "price": "11.90"
+ },
+ {
+  "cat": "Entrées Froides",
+  "name": "Tomate crevettes grises",
+  "desc": "",
+  "price": "16.90"
+ },
+ {
+  "cat": "Entrées Froides",
+  "name": "Tomate crevettes grises  en plat",
+  "desc": "",
+  "price": "27.90"
+ },
+ {
+  "cat": "Entrées Froides",
+  "name": "Tomate crevettes roses",
+  "desc": "",
+  "price": "14.90"
+ },
+ {
+  "cat": "Entrées Froides",
+  "name": "Cœurs d’artichauts",
+  "desc": "",
+  "price": "10.90"
+ },
+ {
+  "cat": "Entrées Froides",
+  "name": "Cœurs de palmiers",
+  "desc": "",
+  "price": "10.90"
+ },
+ {
+  "cat": "Entrées Froides",
+  "name": "Salade mixte",
+  "desc": "",
+  "price": "6.50"
+ },
+ {
+  "cat": "Entrées Chaudes",
+  "name": "Doigts de Fatima",
+  "desc": "Viande Hachée pur Boeuf enrobée d'une pâte croustillante le tout nappé de sauce tomate et gratiné",
+  "price": "11.90"
+ },
+ {
+  "cat": "Entrées Chaudes",
+  "name": "Brick à l’œuf",
+  "desc": "",
+  "price": "10.90"
+ },
+ {
+  "cat": "Entrées Chaudes",
+  "name": "Brick au Thon",
+  "desc": "",
+  "price": "11.90"
+ },
+ {
+  "cat": "Entrées Chaudes",
+  "name": "Merguez orientales",
+  "desc": "",
+  "price": "15.90"
+ },
+ {
+  "cat": "Entrées Chaudes",
+  "name": "Crevettes orientales",
+  "desc": "",
+  "price": "15.90"
+ },
+ {
+  "cat": "Entrées Chaudes",
+  "name": "Scampis aux petits légumes",
+  "desc": "",
+  "price": "16.90"
+ },
+ {
+  "cat": "Entrées Chaudes",
+  "name": "Scampis à l’ail",
+  "desc": "",
+  "price": "16.90"
+ },
+ {
+  "cat": "Entrées Chaudes",
+  "name": "Cuisses de grenouille",
+  "desc": "",
+  "price": "16.90"
+ },
+ {
+  "cat": "Entrées Chaudes",
+  "name": "Cassolette de fruits de mer",
+  "desc": "",
+  "price": "16.90"
+ },
+ {
+  "cat": "Entrées Chaudes",
+  "name": "Gambas grillées (parfumées à l’huile d’olive)",
+  "desc": "",
+  "price": "16.90"
+ },
+ {
+  "cat": "Entrées Chaudes",
+  "name": "Calamars maison",
+  "desc": "",
+  "price": "16.90"
+ },
+ {
+  "cat": "Entrées Chaudes",
+  "name": "Sardines grillées",
+  "desc": "",
+  "price": "15.50"
+ },
+ {
+  "cat": "Les Tajines",
+  "name": "Tagine d’agneau aux légumes",
+  "desc": "",
+  "price": "25.90"
+ },
+ {
+  "cat": "Les Tajines",
+  "name": "Tagine de bœuf aux légumes",
+  "desc": "",
+  "price": "25.90"
+ },
+ {
+  "cat": "Les Tajines",
+  "name": "Tagine de poulet aux légumes ou aux citrons confits et olives",
+  "desc": "",
+  "price": "25.90"
+ },
+ {
+  "cat": "Les Tajines",
+  "name": "Tajine aux légumes de saison",
+  "desc": "",
+  "price": "20.00"
+ },
+ {
+  "cat": "Les Tajines",
+  "name": "Tagine d’agneau aux pruneaux",
+  "desc": "",
+  "price": "25.90"
+ },
+ {
+  "cat": "Les Tajines",
+  "name": "Tagine de bœuf aux pruneaux",
+  "desc": "",
+  "price": "25.90"
+ },
+ {
+  "cat": "Desserts",
+  "name": "Assortiment de Pâtisseries",
+  "desc": "",
+  "price": "9.90"
+ },
+ {
+  "cat": "Desserts",
+  "name": "Baklawa",
+  "desc": "Triangle de pâte feuilletée au miel et farci d'amandes et noix pilées",
+  "price": "9.50"
+ },
+ {
+  "cat": "Desserts",
+  "name": "Kataïf",
+  "desc": "Cheveux d'ange au miel et farci d'amandes et noix pilées",
+  "price": "9.50"
+ },
+ {
+  "cat": "Desserts",
+  "name": "Crêpe Moustapha",
+  "desc": "",
+  "price": "9.90"
+ },
+ {
+  "cat": "Desserts",
+  "name": "Crêpe Moustapha Flambée",
+  "desc": "",
+  "price": "11.90"
+ },
+ {
+  "cat": "Desserts",
+  "name": "Crème brûlée",
+  "desc": "",
+  "price": "9.50"
+ },
+ {
+  "cat": "Desserts",
+  "name": "Dame Blanche",
+  "desc": "",
+  "price": "9.90"
+ },
+ {
+  "cat": "Desserts",
+  "name": "Dame Noire",
+  "desc": "",
+  "price": "9.90"
+ },
+ {
+  "cat": "Desserts",
+  "name": "Brésilienne",
+  "desc": "",
+  "price": "10.90"
+ },
+ {
+  "cat": "Desserts",
+  "name": "Orange givrée",
+  "desc": "",
+  "price": "9.90"
+ },
+ {
+  "cat": "Desserts",
+  "name": "Sorbets : Citron - Framboise - Mangue- Fruits de la Passion",
+  "desc": "",
+  "price": "9.90"
+ },
+ {
+  "cat": "Thé et Café",
+  "name": "Thé à la Menthe Petite théière",
+  "desc": "",
+  "price": "6.90"
+ },
+ {
+  "cat": "Thé et Café",
+  "name": "Thé à la menthe Grande théière",
+  "desc": "",
+  "price": "9.90"
+ },
+ {
+  "cat": "Thé et Café",
+  "name": "Café",
+  "desc": "",
+  "price": "3.50"
+ },
+ {
+  "cat": "Lunch",
+  "name": "Servi uniquement les midis sauf les weekends et les jours fériés",
+  "desc": "Plat au choix couscous:\r\n - Brochettes de poulet\r\n - Brochettes d'agneau ou de boeuf\r\n - Kefta\r\n - Ragoût\r\nUne boisson au choix",
+  "price": "18.90"
+ }
+]
